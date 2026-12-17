@@ -4,6 +4,8 @@
 
 **Research draft · Independent review pending**
 
+[First public revision and checksums](PUBLICATION.md) · [Download the current files](https://github.com/levyio/macular-degeneration-smart-glasses/archive/refs/heads/main.zip)
+
 A word can be large enough to read yet still land partly inside a blind area. These proposed glasses would copy a selected word to a part of the visual field where the reader retains useful vision. The intended first use is reading a distant sign while seated, for someone with central vision loss from geographic atrophy in age-related macular degeneration (AMD).
 
 **Try it offline.** Open [demo.html](demo.html) in a browser after downloading the project. Compare the same word above, below or at the centre of an artificial field map. Use the buttons with a keyboard or touch. The result is also written out. No camera, account, connection or medical data are needed.
@@ -36,8 +38,13 @@ The Python check compares the table and article summaries. The JavaScript tests 
 
 ## Work together
 
-Open an issue with one observation or question. No code or personal medical information is needed. The [collaboration protocol](CONTRIBUTING.md) covers independent review, reproducibility, disclosure, disagreement and credit. [Draft history](DRAFT.md) records how this starting material was prepared.
+[Propose a check or correction](https://github.com/levyio/macular-degeneration-smart-glasses/issues/new?template=proposal.md) or [report an accessibility problem](https://github.com/levyio/macular-degeneration-smart-glasses/issues/new?template=access.md). No code or personal medical information is needed. The [collaboration protocol](CONTRIBUTING.md) covers independent review, reproducibility, disclosure, disagreement and credit. [Draft history](DRAFT.md) records how this starting material was prepared.
 
 ## Open use
 
 Original articles and data summaries use CC BY-SA 4.0. Code uses GPLv3 only. Hardware sources use CERN-OHL-S-2.0. See the [licence map](LICENSE). The project charges no royalties. Third-party patents may exist. [Read the patent review leads](PATENTS.md) before considering implementation.
+
+## Related open projects
+
+- [Cell replacement for retinal degeneration](https://github.com/levyio/retinal-degeneration-cell-replacement)
+- [Hair cell regeneration for sensorineural hearing loss](https://github.com/levyio/sensorineural-hearing-loss-hair-cell-regeneration)
