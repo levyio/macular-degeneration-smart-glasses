@@ -1,0 +1,43 @@
+# Macular degeneration | Smart glasses for reading
+
+[Français](FR.md) · [How to contribute](CONTRIBUTING.md) · [Evidence](EVIDENCE.md) · [Patents and open access](PATENTS.md)
+
+**Research draft · Independent review pending**
+
+A word can be large enough to read yet still land partly inside a blind area. These proposed glasses would copy a selected word to a part of the visual field where the reader retains useful vision. The intended first use is reading a distant sign while seated, for someone with central vision loss from geographic atrophy in age-related macular degeneration (AMD).
+
+**Try it offline.** Open [demo.html](demo.html) in a browser after downloading the project. Compare the same word above, below or at the centre of an artificial field map. Use the buttons with a keyboard or touch. The result is also written out. No camera, account, connection or medical data are needed.
+
+[Read the optical design](hardware/OPTICS.md) · [Check the geometry](MODEL.md) · [Explore a separate PRIMA idea](PRIMA.md)
+
+**What exists** is a placement calculation, a teaching demonstration and preliminary optical dimensions. No glasses have been manufactured or tested. The demonstration shows overlap only. It cannot predict someone's vision or determine a prescription. The design has no connection to a retinal implant.
+
+## The question to settle
+
+Would placing the same enlarged image in a mapped location improve correct words per minute over ordinary zoom, without more errors, fatigue or missed peripheral objects? A promising result in simulated field loss [G3](https://pubmed.ncbi.nlm.nih.gov/41995420/) leaves this clinical question open. A trial of an existing device [G4](https://pubmed.ncbi.nlm.nih.gov/40905748/) illustrates why comfort and continued use matter.
+
+## First contributions
+
+- **Readers and accessibility reviewers** can describe which part of the explanation is confusing, without sharing medical details.
+- **Optical engineers** can independently check the extreme rays and the difference between the simplified aperture calculation and a real combiner.
+- **Software contributors** can add synthetic maps and propose a fair comparison with an equally magnified baseline.
+- **Low-vision professionals** can critique the proposed outcome measures, assumptions about fixation and reasons a mapped position might fail.
+
+## Run the checks
+
+Open the folder in a terminal and run these commands with Python 3.9 or later and Node.js 18 or later. No additional packages are needed.
+
+```sh
+python3 check.py
+node test.js
+```
+
+The Python check compares the table and article summaries. The JavaScript tests exercise the exact geometry code used by the demo. Neither check measures vision.
+
+## Work together
+
+Open an issue with one observation or question. No code or personal medical information is needed. The [collaboration protocol](CONTRIBUTING.md) covers independent review, reproducibility, disclosure, disagreement and credit. [Draft history](DRAFT.md) records how this starting material was prepared.
+
+## Open use
+
+Original articles and data summaries use CC BY-SA 4.0. Code uses GPLv3 only. Hardware sources use CERN-OHL-S-2.0. See the [licence map](LICENSE). The project charges no royalties. Third-party patents may exist. [Read the patent review leads](PATENTS.md) before considering implementation.
