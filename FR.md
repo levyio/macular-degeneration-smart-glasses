@@ -1,5 +1,11 @@
 # Dégénérescence maculaire | Lunettes de lecture à affichage déporté
 
+**Envie de participer ?** [Une fois](START.md#one-contribution) · [Régulièrement](START.md#scheduled-contributions) · [Lire seulement](#le-projet)
+
+[Suivi des tâches](PROGRESS.md) · Après téléchargement, ouvrez **START.html** et choisissez **Français**. Rien ne sera programmé sans votre accord.
+
+## Le projet
+
 [English](README.md) · [Sources](EVIDENCE.md)
 
 Ces lunettes expérimentales viseraient à aider les personnes qui ont perdu la vision centrale à cause de la dégénérescence maculaire liée à l’âge (DMLA). Le principe serait d’afficher une copie agrandie d’un mot à un endroit du champ visuel où les lettres restent lisibles.
