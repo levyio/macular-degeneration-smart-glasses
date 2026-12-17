@@ -1,5 +1,7 @@
 # Dégénérescence maculaire | Lunettes de lecture à affichage déporté
 
+[AGENTS.md](AGENTS.md) suffit à lui seul pour commencer hors ligne et transmettre un brouillon à une autre personne ou IA. Aucun compte ou fournisseur imposé. [Salon public du projet](https://open-effort.wavy-pig-4131.chatgpt.site/chat.html?room=glasses) sur le site bêta provisoire.
+
 **Déplacer un mot agrandi permet-il de mieux lire qu’avec un zoom classique ?**
 
 **Hypothèse de départ.** À taille égale, placer le mot dans une zone où la vision est utile pourrait aider certains lecteurs. La fatigue pourrait aussi annuler le gain.
