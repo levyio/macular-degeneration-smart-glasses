@@ -1,4 +1,8 @@
-# Macular degeneration | Smart glasses for reading
+# Macular Degeneration
+
+**Smart glasses for reading**
+
+[Try the offline simulation](BUILD.md) · The glasses are a proposal. No wearable or clinical device is available.
 
 **Can moving a magnified word help someone with central vision loss read more accurately than ordinary zoom?**
 
