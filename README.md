@@ -1,10 +1,18 @@
 # Macular degeneration | Smart glasses for reading
 
+**Can moving a magnified word help someone with central vision loss read more accurately than ordinary zoom?**
+
+**Starting thesis.** At the same magnification, placing the word in a usable part of the visual field may help some readers. A comparison could also find no advantage or more fatigue.
+
+[Open the project page](https://open-effort.wavy-pig-4131.chatgpt.site/#project/glasses) · [See the Open Effort directory](https://open-effort.wavy-pig-4131.chatgpt.site/)
+
 **Would you like to help?** [Contribute once](START.md#one-contribution) · [Set up a schedule](START.md#scheduled-contributions) · [Just read](#about-the-project)
 
-[Progress map](PROGRESS.md) · [Open Effort directory](https://github.com/levyio/open-effort) · After downloading, open **START.html** for the three choices. Nothing is scheduled by default.
+[Progress map](PROGRESS.md) · After downloading, open **START.html** for the three choices. Nothing is scheduled by default.
 
 [Français](FR.md) · [How to contribute](CONTRIBUTING.md) · [Evidence](EVIDENCE.md) · [Patents and open access](PATENTS.md)
+
+[Explore another direction](https://github.com/levyio/macular-degeneration-smart-glasses/issues/new?template=branch.md) · [Discussion and public priority vote](https://github.com/levyio/open-effort/issues/1)
 
 ## About the project
 

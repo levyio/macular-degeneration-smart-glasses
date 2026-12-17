@@ -1,5 +1,9 @@
 # Dégénérescence maculaire | Lunettes de lecture à affichage déporté
 
+**Déplacer un mot agrandi permet-il de mieux lire qu’avec un zoom classique ?**
+
+**Hypothèse de départ.** À taille égale, placer le mot dans une zone où la vision est utile pourrait aider certains lecteurs. La fatigue pourrait aussi annuler le gain.
+
 **Envie de participer ?** [Une fois](START.md#one-contribution) · [Régulièrement](START.md#scheduled-contributions) · [Lire seulement](#le-projet)
 
 [Suivi des tâches](PROGRESS.md) · Après téléchargement, ouvrez **START.html** et choisissez **Français**. Rien ne sera programmé sans votre accord.
